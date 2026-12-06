@@ -1,6 +1,6 @@
 # ItemLocks Prime Extension
 
-A lightweight client-side Fabric addon for [ItemLocks](https://modrinth.com/mod/itemlocks) (Minecraft **26.3**).
+A lightweight client-side Fabric addon for [ItemLocks](https://modrinth.com/mod/itemlocks) (Minecraft **26.3**), made specifically for **Primeblocks.net** (and its **Purse** / **Handtasche** Shulker Boxes).
 
 ## Features
 
