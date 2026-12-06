@@ -18,18 +18,6 @@ A lightweight client-side Fabric addon for [ItemLocks](https://modrinth.com/mod/
 * Fabric API
 * [ItemLocks](https://modrinth.com/mod/itemlocks) (`ktnilcks`)
 
-## Building
-
-```bash
-./gradlew build
-```
-
-The compiled mod JAR will be placed in `build/libs/`.
-
-## Installation
-
-Place the built `itemlocks-prime-extension-<version>.jar` into your Minecraft `mods` folder alongside ItemLocks.
-
 ## License
 
 MIT — see [LICENSE](LICENSE).
