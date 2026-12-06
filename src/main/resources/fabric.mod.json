@@ -2,8 +2,8 @@
 	"schemaVersion": 1,
 	"id": "itemlocks_prime_extension",
 	"version": "${version}",
-	"name": "ItemLocks Prime Extension",
-	"description": "Allows right-clicking locked Shulker Boxes with the Purse / Handtasche enchantment to open them while keeping all other ItemLocks protections active.",
+	"name": "ItemLocks Primeblocks Extension",
+	"description": "Client-side ItemLocks addon for Primeblocks.net that allows right-clicking locked Shulker Boxes with the Purse / Handtasche enchantment to open them while keeping all other ItemLocks protections active.",
 	"authors": [
 		"melonengolemm"
 	],
