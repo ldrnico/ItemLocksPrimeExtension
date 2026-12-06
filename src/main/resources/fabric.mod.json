@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "itemlocks_prime_extension",
+	"version": "${version}",
+	"name": "ItemLocks Prime Extension",
+	"description": "Allows right-clicking locked Shulker Boxes with the Purse / Handtasche enchantment to open them while keeping all other ItemLocks protections active.",
+	"authors": [
+		"melonengolemm"
+	],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"de.melonengolemm.itemlocksprimeextension.ItemLocksPrimeExtensionClient"
+		]
+	},
+	"mixins": [
+		"itemlocks_prime_extension.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": ">=26.3",
+		"java": ">=25",
+		"ktnilcks": "*"
+	}
+}

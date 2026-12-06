@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "de.melonengolemm.itemlocksprimeextension.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"LockManagerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
