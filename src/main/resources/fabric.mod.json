@@ -8,6 +8,7 @@
 		"melonengolemm"
 	],
 	"license": "MIT",
+	"icon": "assets/itemlocks_prime_extension/icon.png",
 	"environment": "client",
 	"entrypoints": {
 		"client": [
