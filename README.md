@@ -20,4 +20,4 @@ A lightweight client-side Fabric addon for [ItemLocks](https://modrinth.com/mod/
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+All Rights Reserved — see [LICENSE](LICENSE).
