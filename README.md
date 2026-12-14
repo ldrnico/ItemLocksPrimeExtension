@@ -16,7 +16,7 @@ A lightweight client-side Fabric addon for [ItemLocks](https://modrinth.com/mod/
 * Minecraft `26.3`
 * Fabric Loader `>=0.19.5`
 * Fabric API
-* [ItemLocks](https://modrinth.com/mod/itemlocks) (`ktnilcks`)
+* [ItemLocks](https://modrinth.com/mod/itemlocks) (`Kirdow`)
 
 ## License
 
